@@ -1,0 +1,1 @@
+This is a mini project for the React Roadmap: https://roadmap.sh/projects/weather-app
